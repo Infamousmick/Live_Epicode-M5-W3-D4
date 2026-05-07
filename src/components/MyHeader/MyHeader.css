@@ -1,0 +1,12 @@
+.headerContainer {
+    width: fit-content
+}
+
+ul {
+    list-style: none;
+
+}
+
+ul li {
+    cursor: pointer;
+}
